@@ -127,6 +127,8 @@
 
 - **[google-workspace-skills](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Suite of Google Workspace integrations: Gmail, Google Calendar, Google Chat, Google Docs, Google Sheets, Google Slides, and Google Drive. Cross-platform OAuth with lightweight MCP-free architecture.
 
+- **[Viewlify](https://github.com/benjaminb10/viewlify-mcp)**: Three Claude skills built on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. Bundled with the Viewlify MCP server as a Claude Code plugin.
+
 ---
 
 ## 🤝 Product & PM Skills
