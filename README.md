@@ -151,7 +151,7 @@
 
 - **[NotFair](https://github.com/nowork-studio/NotFair)** — Open-source Claude Code skills for SEO, Google Ads, and Meta Ads (~2.9k stars, MIT). Covers [SEO](https://github.com/nowork-studio/NotFair/tree/main/seo) (site analysis, keyword research, meta tags, schema markup, GEO optimization, content writing), [Google Ads](https://github.com/nowork-studio/NotFair/tree/main/google-ads) (audits, wasted-spend detection, keyword and bid management), and [Meta Ads](https://github.com/nowork-studio/NotFair/tree/main/meta-ads) (ROAS, creative fatigue, audience overlap). Connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 
-- **[google-ads-search-terms-review](https://github.com/Pipeyield/google-ads-search-terms-review)** — Reviews a Google Ads search terms export, suggests negative keywords and checks them for literal conflicts with protected searches and the keywords you supply. Needs an assistant that can run Python 3.10+ on your computer. No Pipeyield account.
+- **[Pipeyield](https://github.com/Pipeyield/pipeyield-review)** — Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
 
 ---
 
