@@ -98,6 +98,8 @@
 
 - **[elevenlabs](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Text-to-speech narration and two-host podcast generation from documents using the ElevenLabs API. Ideal for turning blog posts and case studies into audio content.
 
+- **[kling-ai](https://github.com/klingai-tech/claude-plugin)** — Official Kling AI skills and remote OAuth 2.1 MCP plugin (`https://kling.ai/mcp/plugin`) for generating product launch videos, feature demo clips, hero images, and storyboarded GTM campaigns.
+
 - **[docx](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Creates, reads, edits, and manipulates Word documents. Use for case studies, white papers, one-pagers, and sales enablement docs with professional formatting.
 
 - **[pdf](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Extracts text, tables, metadata; merges and annotates PDFs. Use for competitor teardowns, analyst reports, and building content libraries from existing assets.
