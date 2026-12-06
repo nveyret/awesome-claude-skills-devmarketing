@@ -104,6 +104,7 @@
 
 - **[claude-epub-skill](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Converts markdown documents, research reports, and chat summaries into downloadable epub files for Kindle. Good for distributing in-depth developer guides.
 - **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — Local-first CLI, MCP server, and coding-agent skills for composing, editing, and assembling explainer or demo videos from editable plan.json timelines.
+- **[Giky API B2B Explainer Cutaway](https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-b2b-explainer-motion/SKILL.md)** — Prepares a short, narration-matched motion insert and a quote for review before any hosted generation using prepaid credits.
 
 ---
 
