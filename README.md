@@ -121,6 +121,8 @@
 
 ## 📱 Social & Community
 
+- **[SocialMediaScraper research skills](https://github.com/aistudio12/socialmediascraper-skills)** — 20 MIT workflows for bounded public-comment/FAQ evidence, creator and competitor research, campaign reports and video/transcript briefs. Preserves source URLs, dates and sampling limits for developer-marketing research. Free Claude plugin installation; live data requires customer authentication and prepaid API balance. [Website](https://socialmediascraper.org/) · [Developer setup](https://socialmediascraper.org/docs/).
+
 - **[linkedin](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — General-purpose LinkedIn automation via Linked API: fetch profiles, search people and companies, send messages, manage connections, and create posts. Supports Sales Navigator for ABM prospecting.
 
 - **[x-twitter-scraper](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — X/Twitter data extraction for community monitoring, developer conversations, and competitive intelligence.
