@@ -143,6 +143,8 @@
 
 ## 🗂️ Collections
 
+- **[Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin)** — 32 Claude Code skills with a hosted OAuth MCP server for market monitoring, LinkedIn content planning and scheduling, product-specific lead qualification, and sales opportunity tracking. Proprietary, with MCP access on the free CRM plan.
+
 - **[@clawfu/mcp-skills](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — 169 expert-sourced marketing skills (Dunford, Schwartz, Ogilvy, Cialdini) as an MCP server with brand memory. Comprehensive positioning and persuasion frameworks.
 
 - **[wondelai/skills](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — 25 agent skills for UX design, marketing/CRO, sales, product strategy, and growth based on books by Norman, Cialdini, Ries, Hormozi, and others.
