@@ -104,6 +104,7 @@
 
 - **[claude-epub-skill](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Converts markdown documents, research reports, and chat summaries into downloadable epub files for Kindle. Good for distributing in-depth developer guides.
 - **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — Local-first CLI, MCP server, and coding-agent skills for composing, editing, and assembling explainer or demo videos from editable plan.json timelines.
+- **[Magic Hour Skills](https://github.com/magichourhq/skills)** — MIT-licensed collection of 23 agent skills and a hosted [MCP server](https://magichour.ai/mcp) for generating and editing AI video, images, voiceovers, and lip-sync assets for developer marketing and product demos.
 
 ---
 
