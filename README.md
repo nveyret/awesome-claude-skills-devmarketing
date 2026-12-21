@@ -104,6 +104,7 @@
 
 - **[claude-epub-skill](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Converts markdown documents, research reports, and chat summaries into downloadable epub files for Kindle. Good for distributing in-depth developer guides.
 - **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — Local-first CLI, MCP server, and coding-agent skills for composing, editing, and assembling explainer or demo videos from editable plan.json timelines.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ---
 
