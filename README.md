@@ -151,7 +151,7 @@
 
 - **[NotFair](https://github.com/nowork-studio/NotFair)** — Open-source Claude Code skills for SEO, Google Ads, and Meta Ads (~2.9k stars, MIT). Covers [SEO](https://github.com/nowork-studio/NotFair/tree/main/seo) (site analysis, keyword research, meta tags, schema markup, GEO optimization, content writing), [Google Ads](https://github.com/nowork-studio/NotFair/tree/main/google-ads) (audits, wasted-spend detection, keyword and bid management), and [Meta Ads](https://github.com/nowork-studio/NotFair/tree/main/meta-ads) (ROAS, creative fatigue, audience overlap). Connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 
-- **[leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills)** — 50 MIT-licensed GTM skills for Claude, ChatGPT and Cursor: outbound prospect lists, contact enrichment and email verification, account research, hiring signals and CRM cleanup through the Leadsets API and MCP server.
+- **[leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills)** - 50 MIT-licensed GTM skills for Claude, ChatGPT and Cursor: outbound prospect lists, contact enrichment and email verification, account research, hiring signals and CRM cleanup through the Leadsets API and MCP server.
 
 ---
 
