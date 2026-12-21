@@ -105,6 +105,8 @@
 - **[claude-epub-skill](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Converts markdown documents, research reports, and chat summaries into downloadable epub files for Kindle. Good for distributing in-depth developer guides.
 - **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — Local-first CLI, MCP server, and coding-agent skills for composing, editing, and assembling explainer or demo videos from editable plan.json timelines.
 
+- **[Maestro Video Skill](https://github.com/AceDataCloud/Skills/blob/d65cf80331171ccdb8a9eaa9d30059374f1a997d/skills/maestro-video/SKILL.md)** — Turns an approved tutorial outline and reference screenshots into a narrated, captioned draft for a documentation launch. Requires an Ace Data Cloud API credential and metered video generation.
+
 ---
 
 ## 🔬 Market Research & Intelligence
