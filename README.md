@@ -131,6 +131,8 @@
 
 ## 🤝 Product & PM Skills
 
+- **[FormPine](https://github.com/qiayanai/formpine)** — Create a beta signup form from a launch brief, embed it in a landing page and review aggregate responses.
+
 - **[pm-skills](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — 24 product management skills across the Triple Diamond lifecycle with agentskills.io spec compliance, templates, and MCP server support. Bridges PM and GTM for launch planning.
 
 - **[Product-Manager-Skills](https://github.com/nveyret/awesome-claude-skills-devmarketing)** — Product management skill library covering discovery, prioritization, PRDs, roadmap planning, and SaaS metrics.
